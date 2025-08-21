@@ -1,0 +1,108 @@
+{
+  "employees": [
+    {
+      "id": "09",
+      "name": "SALAM",
+      "department": "OFFICE STAFF",
+      "position": "IT"
+    },
+    {
+      "id": "10",
+      "name": "ISMAIL",
+      "department": "OFFICE STAFF",
+      "position": "IT"
+    },
+    {
+      "id": "11",
+      "name": "KORIM",
+      "department": "OFFICE STAFF",
+      "position": "IT"
+    }
+  ],
+  "attendanceRecords": [
+    {
+      "id": "1",
+      "employeeId": "09",
+      "employeeName": "SALAM",
+      "department": "OFFICE STAFF",
+      "position": "IT",
+      "date": "8/20/2025",
+      "weekday": "MONDAY",
+      "checkIn": "9:00AM",
+      "clockOut": "10:20AM",
+      "clockIn": "10:45AM",
+      "clockOut2": "11:55AM",
+      "clockIn2": "12:30PM",
+      "breakLunchOut": "2:00PM",
+      "breakLunchIn": "3:00PM",
+      "clockOut3": "5:55PM",
+      "clockIn3": "6:15PM",
+      "checkOut": "9:00PM",
+      "workedHour": "12H",
+      "shift": "DAY SHIFT"
+    },
+    {
+      "id": "2",
+      "employeeId": "10",
+      "employeeName": "ISMAIL",
+      "department": "OFFICE STAFF",
+      "position": "IT",
+      "date": "8/20/2025",
+      "weekday": "MONDAY",
+      "checkIn": "9:00AM",
+      "clockOut": "9:15AM",
+      "clockIn": "9:30AM",
+      "clockOut2": "11:15AM",
+      "clockIn2": "12:30PM",
+      "breakLunchOut": "1:00PM",
+      "breakLunchIn": "2:00PM",
+      "clockOut3": "5:00PM",
+      "clockIn3": "5:20PM",
+      "checkOut": "9:00PM",
+      "workedHour": "12H",
+      "shift": "DAY SHIFT"
+    },
+    {
+      "id": "3",
+      "employeeId": "10",
+      "employeeName": "ISMAIL",
+      "department": "OFFICE STAFF",
+      "position": "IT",
+      "date": "8/20/2025",
+      "weekday": "MONDAY",
+      "checkIn": "9:00PM",
+      "clockOut": "9:15AM",
+      "clockIn": "10:00PM",
+      "clockOut2": "11:58PM",
+      "clockIn2": "12:20AM",
+      "breakLunchOut": "6:15AM",
+      "breakLunchIn": "06:30AM",
+      "clockOut3": "7:58AM",
+      "clockIn3": "8:15AM",
+      "checkOut": "9:00AM",
+      "workedHour": "12H",
+      "shift": "NIGHT SHIFT"
+    },
+    {
+      "id": "4",
+      "employeeId": "11",
+      "employeeName": "KORIM",
+      "department": "OFFICE STAFF",
+      "position": "IT",
+      "date": "8/20/2025",
+      "weekday": "MONDAY",
+      "checkIn": "9:00PM",
+      "clockOut": "9:20PM",
+      "clockIn": "9:40PM",
+      "clockOut2": "10:20PM",
+      "clockIn2": "10:40PM",
+      "breakLunchOut": "11:58PM",
+      "breakLunchIn": "12:12AM",
+      "clockOut3": "1:30AM",
+      "clockIn3": "2:00AM",
+      "checkOut": "9:00AM",
+      "workedHour": "12H",
+      "shift": "NIGHT SHIFT"
+    }
+  ]
+}
